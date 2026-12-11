@@ -1,0 +1,20 @@
+{
+  "name": "solve-with-less-tools",
+  "interface": {
+    "displayName": "Solve With Less"
+  },
+  "plugins": [
+    {
+      "name": "solve-with-less",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
