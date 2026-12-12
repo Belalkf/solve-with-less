@@ -1,10 +1,10 @@
 # Solve With Less
 
-Use this Codex skill to find work your app repeats, choose a simpler method, and check that the app still gives the same results. Ask for a short lesson when you want to understand the method.
+This Codex skill helps an agent find work your app repeats, choose a simpler method, and check that users still get the right results.
 
 ## Install in Codex
 
-Run these commands in a terminal.
+Add this GitHub repository as a Codex marketplace, then install the plugin.
 
 ```sh
 codex plugin marketplace add Belalkf/solve-with-less

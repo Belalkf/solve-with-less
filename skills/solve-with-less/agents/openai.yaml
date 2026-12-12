@@ -1,4 +1,4 @@
 interface:
   display_name: "Solve With Less"
-  short_description: "Learn, choose, and test algorithms and data structures"
-  default_prompt: "Use $solve-with-less to choose an algorithm, explain why it fits, and check its result and cost."
+  short_description: "Choose and test algorithms for your code"
+  default_prompt: "Use $solve-with-less to improve this code path, preserve its behavior, and check the result and cost."
