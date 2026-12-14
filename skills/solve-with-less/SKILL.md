@@ -12,6 +12,7 @@ Use this skill when building or reviewing code that needs a clear choice about a
 - Use the [build guide](references/build.md) to choose and implement a method.
 - Use the [measurement guide](references/measure.md) to find and reduce a real cost.
 - Use the [choice map](references/choices.md) to compare methods. Open the [reference index](references/foundations.md) when you need to check a term, a bound, or an algorithm in more detail.
+- Use the [review log guide](references/review-log.md) when reviewing several sections of a repository. Follow the project’s timing rules and check the log before choosing a section.
 
 ## Work on the code
 
