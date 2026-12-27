@@ -2,7 +2,7 @@
 
 Write the skill in your own words. Link to open references when they help the agent check a method. The skill runs without external accounts or packages.
 
-Use the included MIT license for the original files in this folder. Keep the license text unchanged and retain its notice when copying or sharing the folder. The license does not apply to a user's files, private code, or material retrieved during a later task.
+Use the included MIT NON-AI license for the original files in this folder. Keep the license text unchanged and retain its notice when copying or sharing the folder. The license does not apply to a user's files, private code, or material retrieved during a later task.
 
 When extending the skill:
 
