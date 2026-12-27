@@ -23,4 +23,4 @@ To install from a local copy, run `codex plugin marketplace add .` from the pack
 
 If your agent can load standalone skills, install [this skill folder](skills/solve-with-less) using that agent's setup steps. The plugin and the standalone install use the same skill files.
 
-The package uses the [MIT license](skills/solve-with-less/LICENSE). Keep the license and copyright notice when you share it.
+The package uses the [MIT NON-AI license](skills/solve-with-less/LICENSE). Earlier releases keep their original MIT terms. Keep the license and copyright notice when you share it. The [license template](skills/solve-with-less/LICENSE-TEMPLATE) keeps its author's notice.
