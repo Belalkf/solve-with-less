@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "solve-with-less",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Choose, implement, and check efficient algorithms for real code.",
-  "license": "MIT",
+  "license": "LicenseRef-MIT-NON-AI",
   "extensions": {
     "com.openai": {
       "interface": {
